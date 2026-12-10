@@ -4,3 +4,4 @@ mlartifacts/
 mlflow.db
 __pycache__/
 .pytest_cache/
+modeles/run_id.txt
