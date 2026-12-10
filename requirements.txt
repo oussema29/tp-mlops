@@ -11,3 +11,4 @@ httpx==0.28.1            # requis par le TestClient de FastAPI
 joblib==1.4.2            # sérialisation du modèle
 pytest==8.3.4
 pyyaml==6.0.2            # lecture de params.yaml
+pathspec==0.12.1       # compatibilite avec dvc 3.56 (les pathspec recents cassent dvc)
